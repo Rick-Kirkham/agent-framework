@@ -95,11 +95,17 @@ This Agent Sample is intended to introduce you the basics of integrating Agent F
 
 1. Your Azure Bot should have the **Microsoft Teams** channel added under **Channels**.
 
-1. Navigate to the Microsoft Admin Portal (MAC). Under **Settings** and **Integrated Apps,** select **Upload Custom App**.
+1. Navigate to the [Microsoft 365 admin center (MAC)]((https://go.microsoft.com/fwlink/p/?linkid=2024339)). Under **Settings** and **Integrated Apps,** select **Upload custom apps**.
 
-1. Select the `manifest.zip` created in the previous step. 
+1. Select **App, Teams app, Office Add-in, agent, or skill for Microsoft 365** on the **App type** dropdown.
+      
+1. Select the **Choose File** button. 
 
-1. After a short period of time, the agent shows up in Microsoft Teams and Microsoft 365 Copilot.
+1. Navigate to the manifest.zip file you created earlier and complete the upload.
+
+1. After it propagates, the agent shows up in Microsoft Teams and Microsoft 365 Copilot.
+
+   ***Note:*** It can take up to 24 hours for the agent to propagate to client computers.
 
 ## Enabling JWT token validation
 1. By default, the AspNet token validation is disabled in order to support local debugging.
